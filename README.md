@@ -1,6 +1,6 @@
 <h1 align="center">Hola, soy Tatiana Villamizar 👋</h1>
 <p align="center"><b>QA · Automatización con IA · Desarrollo de software</b><br>
-Ingeniera de Sistemas · Girón, Santander, Colombia · Remoto o presencial</p>
+Ingeniera de Sistemas · Bucaramanga, Santander, Colombia · Remoto o presencial</p>
 
 ---
 
