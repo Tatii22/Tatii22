@@ -1,48 +1,50 @@
-<!-- Banner futurista delgado -->
-<img src="https://drive.google.com/uc?export=view&id=1Fljtn_1h4t--GDxr1K75C8HVN9DoA7T_" width="100%" height="300" style="object-fit:cover;">
-
-# I'm Tatiana Villamizar
-
-Soy Ingeniera de Sistemas apasionada por el desarrollo de software, análisis de datos y automatización. Me encanta crear soluciones eficientes y aprender nuevas tecnologías constantemente.
+<h1 align="center">Hola, soy Tatiana Villamizar 👋</h1>
+<p align="center"><b>QA · Automatización con IA · Desarrollo de software</b><br>
+Ingeniera de Sistemas · Girón, Santander, Colombia · Remoto o presencial</p>
 
 ---
 
-## 🔭 Sobre mí
-- Desarrollo Backend con **Java**, **Spring Boot** y **MySQL**.  
-- Desarrollo Frontend con **HTML, CSS y JavaScript**.  
-- Experiencia en **Python** para análisis de datos y proyectos de Machine Learning.  
-- Metodologías ágiles: **Scrum / Git / GitHub**.
+### 🔎 Sobre mí
 
----
+Soy ingeniera de sistemas (UDI) y egresada de Campuslands. Me enfoco en el **aseguramiento de calidad**, la **automatización con IA** y el **análisis de datos**: me gusta encontrar los errores antes de que lleguen al usuario y construir soluciones que funcionen de verdad.
 
-<h3 align="center">💻 Tecnologías y Herramientas</h3>
+- 🧪 He probado **138 flujos de automatización en n8n** y construido 9 subflujos para distintas áreas, 6 de ellos listos para producción.
+- 🌐 Participé en un proyecto web de principio a fin: levantamiento de requerimientos, historias de usuario, mockups en Figma y frontend con **React, TypeScript y Vite**.
+- 🤖 Uso la IA (Claude) como herramienta diaria para desarrollar, probar y documentar.
+- 🧭 En proyectos de equipo he sido **Scrum Master**.
+- 🎯 Busco un rol junior en **QA, automatización con IA o análisis de datos**.
 
-<p align="center">
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=Python&logoColor=white" />
-<img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=Java&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=JavaScript&logoColor=black" />
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=HTML5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=CSS3&logoColor=white" />
-<img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=Spring&logoColor=white" />
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=MySQL&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=GitHub&logoColor=white" />
-<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=Visual-Studio-Code&logoColor=white" />
+### 🛠️ Tecnologías y herramientas
+
+- **Calidad y automatización:** Postman · n8n · pruebas de integración · CI con GitHub Actions
+- **Backend:** Java · Spring Boot · Spring Security (JWT) · JPA · MySQL
+- **Frontend:** React · TypeScript · JavaScript · HTML · CSS · Vite
+- **Móvil:** Kotlin · Jetpack Compose · Room
+- **Datos:** Python · SQL · modelado relacional
+- **Trabajo en equipo:** Git · GitHub · Figma · Scrum
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postman,java,spring,mysql,react,ts,js,html,css,kotlin,python,git,github,figma" alt="Tecnologías" />
 </p>
 
----
+### 🚀 Proyectos destacados
 
-## 💻 Tech Stack
-**Backend:** Java, Spring Boot, MySQL  
-**Frontend:** HTML, CSS, JavaScript  
-**Data & ML:** Python, Pandas, NumPy, Matplotlib  
-**Herramientas:** Git, GitHub, VS Code, Docker
+| Proyecto | Qué es | Tecnologías |
+|---|---|---|
+| [**POS Restaurante**](https://github.com/Tatii22/pos-restaurante) | Punto de venta full stack: ventas, caja, inventario, gastos y reportes. Incluye pruebas e integración continua. | Spring Boot · JWT · MySQL · React · TypeScript |
+| [**CuentCo**](https://github.com/Tatii22/CuentCo) | App Android para registrar ventas y gastos diarios. Funciona 100% sin internet. | Kotlin · Jetpack Compose · Room · MVVM |
+| [**CrediYa**](https://github.com/Tatii22/PROYECTO-CREDIYA) | Sistema de cobro de cartera: clientes, préstamos y pagos. | Java · MySQL · JDBC |
+| [**Red Social Gamer**](https://github.com/Tatii22/Red-Social-Gamer) | Red social de consola hecha en un sprint Scrum, donde fui Scrum Master. | Python · Scrum |
+| [**BD E-Commerce**](https://github.com/Tatii22/Proyecto-de-Base-de-Datos-para-un-E-commerce) | Diseño completo de una base de datos relacional para comercio electrónico. | MySQL · SQL |
 
----
+### 📈 Aprendiendo
 
-## ☕ Support Me
-Si te gusta mi trabajo, ¡puedes contactarme!  
----
+Inglés · más automatización de pruebas
 
-## 📫 Contáctame
-[![Gmail Badge](https://img.shields.io/badge/-tm8497077@gmail.com-c14438?style=for-the-badge&logo=Gmail&logoColor=white)](mailto:tm8497077@gmail.com)
+### 📫 Contacto
+
+<!-- Cuando publiques el portafolio, cambia la URL de abajo y descomenta la línea -->
+<!-- 🌐 **Portafolio:** https://tatii22.github.io/Portafolio -->
+✉️ **Correo:** tm8497077@gmail.com<br>
+<!-- 💼 **LinkedIn:** https://www.linkedin.com/in/tu-usuario -->
 [![LinkedIn Badge](https://img.shields.io/badge/-Tatiana%20Villamizar-0A66C2?style=for-the-badge&logo=LinkedIn&logoColor=white)](https://www.linkedin.com/in/claudia-tatiana-villamizar-marquez-aa2a7a277/)
